@@ -91,15 +91,15 @@
           interests. Our 24-hour concierge team will respond personally with tailored options.</p>
         <div class="mt-14 grid gap-12 lg:grid-cols-5">
           <div class="rounded-lg border border-border bg-card p-8 lg:col-span-3">
-            <form class="space-y-5" noValidate="">
+            <form id="concierge-form" class="space-y-5" novalidate>
               <div class="grid gap-5 sm:grid-cols-2"><label
-                  class="block text-xs tracking-[0.14em] uppercase text-muted-foreground">Full Name<input type="text"
+                  class="block text-xs tracking-[0.14em] uppercase text-muted-foreground">Full Name<input id="full-name" name="fullName" type="text" minlength="2" maxlength="80" required
                     class="mt-2 w-full rounded-md border border-input bg-background px-3.5 py-2.5 text-sm normal-case tracking-normal text-foreground focus:border-primary focus:outline-none"
-                    placeholder="Elena Vance" value="" /></label><label
+                    placeholder="Elena Vance" value="" /><span class="form-error mt-2 hidden text-xs normal-case tracking-normal text-destructive" data-error-for="full-name"></span></label><label
                   class="block text-xs tracking-[0.14em] uppercase text-muted-foreground">Email Address<input
-                    type="email"
+                    id="email-address" name="email" type="email" maxlength="120" required
                     class="mt-2 w-full rounded-md border border-input bg-background px-3.5 py-2.5 text-sm normal-case tracking-normal text-foreground focus:border-primary focus:outline-none"
-                    placeholder="elena@example.com" value="" /></label></div>
+                    placeholder="elena@example.com" value="" /><span class="form-error mt-2 hidden text-xs normal-case tracking-normal text-destructive" data-error-for="email-address"></span></label></div>
               <div class="grid gap-5 sm:grid-cols-2"><label
                   class="block text-xs tracking-[0.14em] uppercase text-muted-foreground">Inquiry Type<select
                     class="mt-2 w-full rounded-md border border-input bg-background px-3.5 py-2.5 text-sm normal-case tracking-normal text-foreground focus:border-primary focus:outline-none">
@@ -107,14 +107,16 @@
                     <option>Dining &amp; Bar Table</option>
                     <option>Spa Appointment</option>
                     <option>Private Event or Gala</option>
-                  </select></label><label class="block text-xs tracking-[0.14em] uppercase text-muted-foreground">Guests
-                  (1–20)<input type="number" min="1" max="20"
+                  </select></label><label                   class="block text-xs tracking-[0.14em] uppercase text-muted-foreground">Guests
+                  (1–20)<input id="guest-count" name="guests" type="number" min="1" max="20" step="1" required
                     class="mt-2 w-full rounded-md border border-input bg-background px-3.5 py-2.5 text-sm normal-case tracking-normal text-foreground focus:border-primary focus:outline-none"
-                    value="2" /></label></div><label
+                    value="2" /><span class="form-error mt-2 hidden text-xs normal-case tracking-normal text-destructive" data-error-for="guest-count"></span></label></div><label
                 class="block text-xs tracking-[0.14em] uppercase text-muted-foreground">Message &amp; Preferred
-                Dates<textarea rows="4"
+                Dates<textarea id="message" name="message" rows="4" minlength="10" maxlength="1000" required
                   class="mt-2 w-full rounded-md border border-input bg-background px-3.5 py-2.5 text-sm normal-case tracking-normal text-foreground focus:border-primary focus:outline-none"
-                  placeholder="Share your desired check-in dates, room preference, or dining requests..."></textarea></label><button
+                  placeholder="Share your desired check-in dates, room preference, or dining requests..."></textarea><span class="form-error mt-2 hidden text-xs normal-case tracking-normal text-destructive" data-error-for="message"></span></label>
+              <div id="form-status" role="status" aria-live="polite" class="hidden rounded-md border border-primary/40 bg-primary/10 px-4 py-3 text-sm text-primary"></div>
+              <button
                 type="submit"
                 class="gold-glow rounded-full bg-primary px-8 py-3 text-xs font-medium tracking-[0.18em] uppercase text-primary-foreground transition-opacity hover:opacity-90">Send
                 Inquiry</button>
@@ -207,6 +209,7 @@
         </div>
       </footer>
 <script src="assets/responsive.js"></script>
+<script src="assets/contact-form.js"></script>
 </body>
 
 </html>
