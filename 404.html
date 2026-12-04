@@ -8,19 +8,19 @@
     (function () {
       var path = window.location.pathname.replace(/\/+$/, '').split('/').pop();
       var pages = {
-        'rooms-and-suites': 'rooms-and-suites.html',
-        'casino-experience': 'casino-experience.html',
-        'dining-and-bars': 'dining-and-bars.html',
-        'events-and-entertainment': 'events-and-entertainment.html',
-        'spa-and-wellness': 'spa-and-wellness.html',
-        'responsible-gaming': 'responsible-gaming.html',
-        'contact': 'contact.html'
+        'rooms-and-suites': 'rooms-and-suites',
+        'casino-experience': 'casino-experience',
+        'dining-and-bars': 'dining-and-bars',
+        'events-and-entertainment': 'events-and-entertainment',
+        'spa-and-wellness': 'spa-and-wellness',
+        'responsible-gaming': 'responsible-gaming',
+        'contact': 'contact'
       };
 
       if (pages[path]) {
         window.location.replace(pages[path]);
       } else {
-        window.location.replace('index.html');
+        window.location.replace('/');
       }
     }());
   </script>
