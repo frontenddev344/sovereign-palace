@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecting...</title>
+  <script>
+    (function () {
+      var path = window.location.pathname.replace(/\/+$/, '').split('/').pop();
+      var pages = {
+        'rooms-and-suites': 'rooms-and-suites.html',
+        'casino-experience': 'casino-experience.html',
+        'dining-and-bars': 'dining-and-bars.html',
+        'events-and-entertainment': 'events-and-entertainment.html',
+        'spa-and-wellness': 'spa-and-wellness.html',
+        'responsible-gaming': 'responsible-gaming.html',
+        'contact': 'contact.html'
+      };
+
+      if (pages[path]) {
+        window.location.replace(pages[path]);
+      } else {
+        window.location.replace('index.html');
+      }
+    }());
+  </script>
+</head>
+<body></body>
+</html>
