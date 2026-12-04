@@ -87,7 +87,7 @@
     modal.className = 'fixed inset-0 z-[100] flex items-center justify-center bg-background/70 px-6 py-8 backdrop-blur-sm';
     modal.innerHTML = `
       <div class="w-full max-w-md rounded-xl border border-primary/40 bg-card px-8 py-10 text-center shadow-2xl sm:px-12 sm:py-12">
-        <img src="favicon.svg" alt="" class="mx-auto mb-6 size-16" />
+        <img src="favicon.svg" alt="" width="40" height="40" class="mx-auto mb-7" style="width: 40px; height: 40px;" />
         <h2 class="font-display text-2xl font-medium text-foreground">Request Received</h2>
         <p class="mx-auto mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">We have received your request and will get back to you shortly.</p>
       </div>
