@@ -4500,3 +4500,104 @@
         opacity: 0
     }
 }
+
+/* Shared responsive refinements */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
+@media (max-width: 640px) {
+    .px-6 {
+        padding-inline: 1rem;
+    }
+
+    .py-20,
+    .py-24 {
+        padding-block: 3.5rem;
+    }
+
+    main h1,
+    main .text-6xl,
+    main .text-5xl {
+        font-size: clamp(2.25rem, 12vw, 3rem);
+        line-height: 1.08;
+    }
+
+    main h2,
+    main .text-4xl,
+    main .sm\:text-5xl {
+        font-size: clamp(1.75rem, 9vw, 2.25rem);
+        line-height: 1.12;
+    }
+
+    main h3,
+    main .text-3xl,
+    main .sm\:text-4xl {
+        font-size: clamp(1.35rem, 7vw, 1.75rem);
+        line-height: 1.2;
+    }
+
+    main .px-8,
+    main .lg\:p-10 {
+        padding: 1.25rem;
+    }
+
+    main .mt-10,
+    main .mt-12 {
+        margin-top: 2rem;
+    }
+
+    main .space-y-12 > :not(:last-child) {
+        margin-bottom: 2rem;
+    }
+
+    footer .grid,
+    main form,
+    main .grid,
+    main .sm\:grid-cols-2,
+    main .lg\:grid-cols-2,
+    main .lg\:grid-cols-3,
+    main .lg\:grid-cols-4 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    footer .gap-6 {
+        gap: 1.5rem;
+    }
+
+    footer .px-6,
+    footer .sm\:px-8 {
+        padding-inline: 1rem;
+    }
+
+    header nav.mobile-open {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0.75rem 1rem 1rem;
+        border-bottom: 1px solid var(--border);
+        background: var(--background);
+        box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.35);
+    }
+
+    header nav.mobile-open a {
+        padding: 0.85rem 0.25rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    header nav.mobile-open a:last-child {
+        border-bottom: 0;
+    }
+}
